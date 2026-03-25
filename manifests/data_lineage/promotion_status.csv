@@ -1,0 +1,7 @@
+topic,dataset_name,raw_registered,bronze_ready,silver_ready,gold_status,blocking_issue,owner,review_date,notes
+climate,core_climate_lineage,yes,yes,yes,go,none,repository,2026-03-20,Silver climate covers all municipality-days in 2020-2024
+population,core_population_denominators,yes,yes,yes,go,none,repository,2026-03-20,Canonical denominator slices are complete for 5570 municipalities per year
+sih,core_sih_lineage,yes,yes,yes,go,none,repository,2026-03-20,Individual and daily SIH outputs reconcile for all years
+sim,core_sim_lineage,yes,yes,yes,go,none,repository,2026-03-20,Underlying cause and any mention logic remain separate and reconciled
+sinasc,core_sinasc_lineage,yes,yes,yes,go,none,repository,2026-03-20,Event and daily SINASC outputs reconcile with gestational age QC materialized
+stillbirth,core_stillbirth_lineage,yes,yes,yes,go,none,repository,2026-03-20,Stillbirth numerator layers reconcile with SINASC linked denominators

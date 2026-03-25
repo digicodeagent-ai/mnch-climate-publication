@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and repository snapshot."
+title: "MNCH-Climate publication repository"
+type: software
+version: 0.1.0
+date-released: 2026-03-25
+license: MIT
+abstract: "Curated publication and reproducibility repository for heat-sensitive maternal, neonatal, and child health outcomes in Brazil, 2020-2024."
+authors:
+  - name: "Boccolini"

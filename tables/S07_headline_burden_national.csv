@@ -1,0 +1,4 @@
+"analysis_unit_id","public_label","group_label","selected_exposure_family_name","preferred_lag_or_window","contrast_operator","estimate","lower_ci","upper_ci","signed_excess","signed_excess_lower","signed_excess_upper","publishable_flag"
+"child_dehydration_admission_count","Child dehydration admission count","Child Hospitalization","Approximate heat index","lag0","acute_p95_vs_reference",3.55470383059911,3.47517076297091,3.63605709909736,707.183689304952,700.84844656129,713.377187106255,TRUE
+"under_five_death_count","Under-five death count","Child Mortality","Approximate heat index","lag0","acute_p95_vs_reference",1.93287333691262,1.90157164364875,1.96469028607256,4733.20658958194,4649.68708320541,4815.37354899111,TRUE
+"preterm_birth_count","Preterm birth count","Perinatal and Birth","Approximate heat index","0_6","q5_vs_q1",1.02052029688477,1.01541375673637,1.02565251794611,6088.46514233599,4596.33091684325,7573.13293785913,TRUE

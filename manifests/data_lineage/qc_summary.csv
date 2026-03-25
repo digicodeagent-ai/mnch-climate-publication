@@ -1,0 +1,16 @@
+topic,dataset_name,layer,qc_check_name,qc_status,qc_metric,qc_value,qc_threshold,issue_flag,notes
+climate,silver_climate_canonical_daily,silver,full_municipality_coverage,pass,municipalities_with_full_daily_coverage,5570,5570,no,2024 silver climate summary reports complete municipality coverage
+climate,silver_climate_canonical_daily,silver,primary_variable_missingness_zero,pass,zero_missing_primary_variables,TMAX_C|RH_MIN_PCT|RH_MEAN_PCT|RH_MAX_PCT|HEAT_INDEX_C,all_true,no,Primary silver climate variables are reported with zero missingness
+population,silver_pop_under5,silver,no_missing_municipality_years,pass,missing_municipality_years,0,0,no,Silver release candidate reports complete municipality-year coverage
+population,silver_pop_wra_15_49,silver,no_duplicate_municipality_years,pass,duplicate_keys,0,0,no,Silver release candidate reports zero duplicate denominator keys
+population,bronze_population_under5,bronze,bronze_audit_pass,pass,year_status,2020-2024 PASS,all_pass,no,Bronze zero-base audit released no blockers
+population,bronze_population_wra,bronze,bronze_audit_pass,pass,year_status,2020-2024 PASS,all_pass,no,Bronze zero-base audit released no blockers
+sih,silver_sih_daily,silver,individual_daily_reconciliation,pass,reconciliation_result,true,true,no,Silver SIH summary reports individual and daily agreement
+sih,silver_sih_daily,silver,municipal_event_coverage,pass,municipalities_with_at_least_one_event,5570,greater_than_zero,no,2024 SIH validation covers all municipalities with events
+sim,silver_sim_daily,silver,individual_daily_reconciliation,pass,reconciliation_result,true,true,no,Silver SIM summary reports individual and daily agreement
+sim,silver_sim_daily,silver,municipal_event_coverage,pass,municipalities_with_at_least_one_event,5567,greater_than_zero,no,2024 SIM validation reports broad municipal coverage
+sinasc,silver_sinasc_daily,silver,event_daily_reconciliation,pass,reconciliation_result,true,true,no,Silver SINASC summary reports event and daily agreement
+sinasc,silver_sinasc_event,silver,ga_final_completeness,pass,share_ga_weeks_completed_final,0.992225,>=0.99,no,2024 silver SINASC summary reports very high final gestational age completeness
+stillbirth,silver_stillbirth_daily,silver,individual_daily_reconciliation,pass,reconciliation_result,true,true,no,Silver stillbirth summary reports individual and daily agreement
+stillbirth,silver_stillbirth_individual,silver,dto_equals_dtnasc_qc,pass,count_dto_ne_dtnasc,0,0,no,Fetal record date equality expectation is fully satisfied in the current series
+stillbirth,silver_stillbirth_daily,silver,denominator_benchmark_match,pass,annual_total_match,true,true,no,Linked SINASC live birth denominators match annual totals

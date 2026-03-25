@@ -1,0 +1,8 @@
+table_id,title,source_manifest,output_path,reference_module,citation_anchor,status,notes
+S01,Dataset inventory by topic source years and observation unit,manifests/dataset_registry.csv,tables/S01_dataset_inventory.md,,,registered,Core inventory populated from observed raw bronze and silver assets
+S02,File counts and row counts by topic dataset year and layer,manifests/layer_inventory.csv,tables/S02_row_counts_by_topic_and_layer.md,,,registered,Year level inventory populated for 2020-2024 scope
+S03,Principal variable inventory with variable class role and layer,manifests/field_inventory.csv,tables/S03_field_inventory.md,,,registered,Principal fields populated from observed bronze headers and silver output schemas
+S05,Raw to bronze promotion rules,manifests/qc_summary.csv,tables/S05_raw_to_bronze_rules.md,,,registered,Rule summary anchored to current QC notes and bronze audit outputs
+S06,Bronze to silver promotion rules,manifests/qc_summary.csv,tables/S06_bronze_to_silver_rules.md,,,registered,Rule summary anchored to current silver validation outputs
+S07,QC and reconciliation summary,manifests/qc_summary.csv,tables/S07_qc_and_reconciliation.md,,,registered,Current QC checks populated through the silver gate
+S08,Gold readiness go no-go matrix,manifests/promotion_status.csv,tables/S08_gold_readiness_matrix.md,,,registered,Current matrix reflects silver approved readiness rather than gold table audit

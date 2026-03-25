@@ -1,0 +1,7 @@
+figure_id,title,source_manifest,figure_type,output_path,reference_module,citation_anchor,status,notes
+F01,Repository pipeline from raw acquisition to gold readiness,manifests/dataset_registry.csv,flowchart,figures/F01_pipeline_overview.md,,,registered,Flowchart should summarize the populated lineage inventory
+F02,Topic coverage timeline by layer,manifests/layer_inventory.csv,timeline,figures/F02_dataset_coverage_timeline.md,,,registered,Timeline should show 2020-2024 coverage by layer and topic
+F03,Row counts by topic and layer,manifests/layer_inventory.csv,bar_chart,figures/F03_row_counts_by_layer.md,,,registered,Figure should emphasize the shift from raw containers to materialized bronze and silver rows
+F04,Variable-type mix by domain,manifests/field_inventory.csv,stacked_bar,figures/F04_variable_type_mix.md,,,registered,Figure should summarize principal field classes across domains
+F05,Missingness and QC dashboard for critical variables,manifests/qc_summary.csv,dashboard,figures/F05_missingness_dashboard.md,,,registered,Dashboard should focus on silver release checks and denominator completeness
+F06,Gold readiness dashboard by domain,manifests/promotion_status.csv,dashboard,figures/F06_gold_readiness_dashboard.md,,,registered,Dashboard should stop at readiness and not replicate gold results
